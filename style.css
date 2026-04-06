@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+}
+body {
+  background-color: #202733;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  background-color: #313a48;
+  width: 100%;
+  max-width: 540px;
+  padding: 40px 24px 64px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.advice-id {
+  color: #53ffaa;
+  font-size: 11px;
+  letter-spacing: 3.46px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.advice-text {
+  color: #cee3e9;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 32px;
+  letter-spacing: -0.26px;
+  text-align: center;
+}
+
+.divider {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.divider img {
+  max-width: 100%;
+}
+
+.generate-btn {
+  background-color: #53ffaa;
+  border: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+
+  position: absolute;
+  bottom: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 48px 48px 79px;
+  }
+
+  .advice-text {
+    font-size: 28px;
+  }
+  .generate-btn:hover {
+    box-shadow: 0 0 40px #53ffaa;
+  }
+}

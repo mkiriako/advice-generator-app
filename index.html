@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="./images/images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <main class="card">
+      <p class="advice-id">ADVICE #<span id="advice-id-number">117</span></p>
+
+      <h1 class="advice-text" id="advice-text">
+        "It is easy to sit up and take notice, what's difficult is getting up
+        and taking action."
+      </h1>
+
+      <picture class="divider">
+        <source
+          media="(min-width: 768px)"
+          srcset="./images/images/pattern-divider-desktop.svg"
+        />
+        <img src="./images/images/pattern-divider-mobile.svg" alt="divider" />
+      </picture>
+
+      <button
+        class="generate-btn"
+        id="generate-btn"
+        aria-label="Generate new advice"
+      >
+        <img src="./images/images/icon-dice.svg" alt="dice icon" />
+      </button>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
